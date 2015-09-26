@@ -4,3 +4,5 @@ Connectors are what makes s4 Core great. You can mix and match them to send and 
 |-----------|-----------------------------------------|---------------|
 | Slack     | https://github.com/tjhorner/s4-slack    | s4-slack      |
 | Telegram  | https://github.com/tjhorner/s4-telegram | s4-telegram   |
+
+[[Creating your own|Creating a Connector]]
